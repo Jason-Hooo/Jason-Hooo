@@ -14,7 +14,7 @@
 
 * 🎓 **Undergraduate at NCCU:** Double majoring in Management Information Systems and Artificial Intelligence Applications.
 * 💼 **AI Engineer Intern:**
-  * **Chailease Holding** (Jul. 2026 – Present): Building production AI on AKS: raised financial-report OCR F1 from 93.5% to 98.8%, built a Pydantic AI agent for Elasticsearch log monitoring, and automated deploys via MCP-driven AI-agent skills.
+  * **Chailease Holding** (Jul. 2026 – Present): raised financial-report OCR F1 from 93.5% to 98.8%, built a Pydantic AI agent for Elasticsearch log monitoring on AKS, and automated deploys via MCP-driven AI-agent skills.
   * **ISRC, NCCU** (Feb. 2026 – Jun. 2026): Led a 6-member team to ship "Yuan-Bao", an agentic RAG chatbot that handled 500+ real student conversations.
 * 🎯 **Career Goal:** Aiming to become an **Applied AI / Backend Engineer**, building reliable, scalable backend systems that bring LLMs and agents into real-world products.
 * 💡 **Current Passion:**
